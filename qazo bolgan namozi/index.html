@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qazo bo‘lgan namoz</title>
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: #1e6fd9;
+            color: white;
+            padding: 35px 15px;
+            text-align: center;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            margin-bottom: 25px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #1e6fd9;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .fact {
+            background: #eef4ff;
+            padding: 15px;
+            border-left: 5px solid #1e6fd9;
+            margin-top: 15px;
+            border-radius: 6px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #ddd;
+            font-size: 14px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            section {
+                padding: 18px;
+            }
+            h1 {
+                font-size: 22px;
+            }
+            h2 {
+                font-size: 18px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            p, li {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header data-aos="fade-down">
+    <h1>Xurshid Muhammad</h1>
+    <p>Mirkomilboyning qazo bo‘lgan namozi haqida aniq faktlarga asoslangan loyiha</p>
+</header>
+
+<main>
+
+    <section data-aos="fade-up">
+        <h2>Namozning Islomdagi o‘rni</h2>
+        <p>
+            Namoz Islomning besh ustunidan biri bo‘lib, har bir balog‘atga
+            yetgan musulmonga farz hisoblanadi. Kuniga besh mahal namoz
+            o‘qilishi shart.
+        </p>
+        <div class="fact">
+            <strong>Aniq fakt:</strong> Kuniga 5 mahal farz namoz bor:
+            bomdod, peshin, asr, shom va xufton.
+        </div>
+    </section>
+
+    <section data-aos="fade-right">
+        <h2>Qazo namoz nima?</h2>
+        <p>
+            Agar farz namoz belgilangan vaqt ichida o‘qilmasa,
+            u namoz qazo bo‘ladi. Vaqt chiqqandan keyin o‘qilsa,
+            qazo namoz hisoblanadi.
+        </p>
+        <div class="fact">
+            <strong>Aniq fakt:</strong> Qazo bo‘lgan namozni o‘qib olish
+            farz bo‘lib qoladi va tark etish gunoh hisoblanadi.
+        </div>
+    </section>
+
+    <section data-aos="fade-left">
+        <h2>Qazo bo‘lishining asosiy sabablari</h2>
+        <ul>
+            <li>Bilmaslik yoki beparvolik</li>
+            <li>Uyqu yoki unutish</li>
+            <li>Safarda yoki og‘ir holatda bo‘lish</li>
+        </ul>
+        <div class="fact">
+            <strong>Aniq fakt:</strong> Uzrsiz qazo qilish gunoh,
+            ammo uzr bilan qazo bo‘lsa ham, baribir o‘qib olish shart.
+        </div>
+    </section>
+
+    <section data-aos="zoom-in">
+        <h2>Mirkomilboyning holati (misol)</h2>
+        <p>
+            Mirkomilboy ayrim yillarda namozga e’tibor bermaganligi sababli
+            bir nechta farz namozlarini o‘tkazib yuborgan.
+        </p>
+        <p>
+            Keyinchalik u namozning farz ekanini anglab,
+            qazo bo‘lgan namozlarini hisoblab chiqib,
+            asta-sekin ado etishni boshlagan.
+        </p>
+        <div class="fact">
+            <strong>Aniq fakt:</strong> Qazo namozlarni bir kunda bir nechta
+            qilib o‘qish joiz.
+        </div>
+    </section>
+
+    <section data-aos="fade-up">
+        <h2>Qazo namoz qanday o‘qiladi?</h2>
+        <ul>
+            <li>Qalb bilan niyat qilinadi</li>
+            <li>Oddiy farz namoz kabi o‘qiladi</li>
+            <li>Imkon bo‘lsa, tartib bilan ado etiladi</li>
+        </ul>
+        <div class="fact">
+            <strong>Aniq fakt:</strong> Niyat til bilan aytilmasa ham,
+            qalb bilan bo‘lsa yetarli hisoblanadi.
+        </div>
+    </section>
+
+    <section data-aos="fade-up">
+        <h2>Xulosa</h2>
+        <p>
+            Qazo namoz — musulmon zimmasidagi qarzdir.
+            Mirkomilboy misolida namozga mas’uliyat bilan qarash
+            va uni vaqtida ado etish naqadar muhim ekanini ko‘ramiz.
+        </p>
+        <p>
+            Ushbu loyiha yoshlarni aniq faktlar asosida
+            namozga jiddiy munosabatda bo‘lishga chorlaydi.
+        </p>
+    </section>
+
+</main>
+
+<footer data-aos="fade-up">
+    <p>© 2026 | Loyiha muallifi: Xurshid Muhammad</p>
+</footer>
+
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({
+        duration: 1000,
+        once: true
+    });
+</script>
+
+</body>
+</html>
